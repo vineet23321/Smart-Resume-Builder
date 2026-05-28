@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Preview Resume</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Resume Preview</h2>
+    <div class="resume-preview" id="preview">
+      <div style="text-align:center;">
+        <img id="resPhoto" src="" alt="" style="max-width:100px; border-radius:50%; display:none;">
+      </div>
+      <h2 id="resName"></h2>
+      <p><strong>Email:</strong> <span id="resEmail"></span></p>
+      <p><strong>Phone:</strong> <span id="resPhone"></span></p>
+      <p><strong>GitHub:</strong> <span id="resGit"></span></p>
+      <p><strong>LinkedIn:</strong> <span id="resLinkedIn"></span></p>
+      <h3>About Me</h3>
+      <p id="resAbout"></p>
+      <h3>Education</h3>
+      <p id="resEducation"></p>
+      <h3>Skills</h3>
+      <p id="resSkills"></p>
+      <h3>Experience / Projects</h3>
+      <p id="resExperience"></p>
+      <button id="downloadBtn" onclick="downloadResume()">Download Resume</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</body>
+</html>

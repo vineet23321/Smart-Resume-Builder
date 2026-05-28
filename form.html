@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Resume Form - Smart Resume Builder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Enter Your Details</h2>
+    <form id="resumeForm">
+      <!-- Basic Info -->
+      <label>Full Name</label>
+      <input type="text" id="name" required>
+
+      <label>Email</label>
+      <input type="email" id="email" required>
+
+      <label>Phone</label>
+      <input type="text" id="phone" required>
+
+      <label>GitHub URL</label>
+      <input type="text" id="github" placeholder="https://github.com/username">
+
+      <label>LinkedIn URL</label>
+      <input type="text" id="linkedin" placeholder="https://linkedin.com/in/username">
+
+      <label>About Me</label>
+      <textarea id="about" placeholder="Write a short intro about yourself"></textarea>
+
+      <label>Education</label>
+      <textarea id="education" required></textarea>
+
+      <label>Skills</label>
+      <textarea id="skills" required></textarea>
+
+      <label>Experience / Projects</label>
+      <textarea id="experience" required></textarea>
+
+      <label>Upload Photo</label>
+      <input type="file" id="photo" accept="image/*">
+
+      <!-- Customization Options -->
+      <h3 style="margin-top:30px; color:#4f46e5;">Customize Your Resume</h3>
+
+      <label>Choose Font</label>
+      <select id="font">
+        <option value="Poppins">Poppins</option>
+        <option value="Arial">Arial</option>
+        <option value="Times New Roman">Times New Roman</option>
+        <option value="Verdana">Verdana</option>
+        <option value="Georgia">Georgia</option>
+      </select>
+
+      <label>Font Size (px)</label>
+      <input type="number" id="fontsize" min="10" max="24" value="16">
+
+      <label>Resume Border Style</label>
+      <select id="borderStyle">
+        <option value="solid">Solid</option>
+        <option value="dashed">Dashed</option>
+        <option value="double">Double</option>
+        <option value="groove">Groove</option>
+      </select>
+
+      <label>Resume Background Color</label>
+      <input type="color" id="bgcolor" value="#f9f9ff">
+
+      <!-- Submit -->
+      <button type="submit">Generate Resume</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
